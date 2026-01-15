@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Django
+db.sqlite3
+.env
+
+# VS Code
+.vscode/
+
+# Documents (do not upload notes)
+*.docx
